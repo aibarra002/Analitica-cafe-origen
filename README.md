@@ -14,4 +14,27 @@ Motor de procesamiento y analítica de datos transaccionales desarrollado en **N
 ---
 
 ##  Estructura del Proyecto
+``text
+cafe-origen-analitica/
+├── src/
+│   ├── analitica.js          # Lógica principal de análisis y algoritmos optimizados (Map, Set, Sliding Window)
+│   ├── catalogo.js           # Gestión y consulta del catálogo de productos
+│   ├── datos.js              # Carga, limpieza y normalización de transacciones
+│   ├── generador.js          # Generación de datos de prueba para benchmarking
+│   ├── medir.js              # Pruebas de rendimiento y medición de tiempos de ejecución
+│   └── reporte.js            # Punto de entrada y generación de reportes ejecutivos vía CLI
+├── bitacora.md               # Registro de decisiones técnicas, pruebas y evolución
+├── README.md                 # Documentación general del proyecto
+└── ventas_limpias.json       # Dataset de transacciones procesadas y limpias
 
+Requisitos previos
+Node.jsPasos para ejecutar
+Clonar el repositorio:
+
+Bash
+git clone [https://github.com/aibarra002/Analitica-cafe-origen.git](https://github.com/aibarra002/Analitica-cafe-origen.git)
+cd Analitica-cafe-origen
+Ejecutar el reporte principal en consola:
+
+Bash
+node src/reporte.js
