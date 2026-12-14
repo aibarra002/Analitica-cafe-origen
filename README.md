@@ -30,11 +30,8 @@ cafe-origen-analitica/
 Requisitos previos
 Node.jsPasos para ejecutar
 Clonar el repositorio:
-
-Bash
-git clone [https://github.com/aibarra002/Analitica-cafe-origen.git](https://github.com/aibarra002/Analitica-cafe-origen.git)
+git clone [https://github.com/aibarra002/Analitica-cafe-origen.git]
 cd Analitica-cafe-origen
 Ejecutar el reporte principal en consola:
-
 Bash
 node src/reporte.js
